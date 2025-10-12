@@ -173,14 +173,34 @@ body {
     transform: translateY(-2px);
 }
 
-/* Device Mockups */
-.hero-mockup {
+/* Hero Screenshots */
+.hero-screenshots {
     display: flex;
-    gap: var(--space-xl);
+    gap: var(--space-md);
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
     margin-top: var(--space-2xl);
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: var(--space-sm) 0;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.hero-screenshot-image {
+    flex-shrink: 0;
+    max-width: 240px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-screenshot-image:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
 .device-mockup {
@@ -750,21 +770,19 @@ body {
         width: 100%;
         max-width: 280px;
     }
-    
-    .hero-mockup {
-        flex-direction: column;
-        align-items: center;
-        gap: var(--space-lg);
+
+    .hero-screenshots {
+        justify-content: flex-start;
+        padding: var(--space-sm) var(--space-md);
+        margin-left: calc(-1 * var(--space-sm));
+        margin-right: calc(-1 * var(--space-sm));
+        width: calc(100% + 2 * var(--space-sm));
+        scroll-snap-type: x mandatory;
     }
-    
-    .device-mockup.iphone {
-        width: 160px;
-        height: 320px;
-    }
-    
-    .device-mockup.ipad {
-        width: 240px;
-        height: 300px;
+
+    .hero-screenshot-image {
+        max-width: 200px;
+        scroll-snap-align: center;
     }
     
     .features-grid,
@@ -825,15 +843,9 @@ body {
     .contrib-card {
         padding: var(--space-lg);
     }
-    
-    .device-mockup.iphone {
-        width: 140px;
-        height: 280px;
-    }
-    
-    .device-mockup.ipad {
-        width: 200px;
-        height: 250px;
+
+    .hero-screenshot-image {
+        max-width: 170px;
     }
 }
 
