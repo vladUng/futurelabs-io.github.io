@@ -433,7 +433,7 @@ body {
 /* Screenshots */
 .screenshots {
     padding: var(--space-2xl) 0;
-    background: var(--background);
+    background: var(--surface);
 }
 
 .screenshots h2 {
@@ -441,8 +441,31 @@ body {
     font-weight: 700;
     text-align: center;
     color: var(--text-primary);
-    margin-bottom: var(--space-sm);
+    margin-bottom: var(--space-2xl);
     letter-spacing: -0.02em;
+}
+
+.screenshots-display {
+    display: flex;
+    gap: var(--space-md);
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.screenshot-image {
+    max-width: 280px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.screenshot-image:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
 .screenshot-grid {
