@@ -1,13 +1,13 @@
-# PolaroidMaker iOS - GitHub Pages
+# MomentFrame - GitHub Pages
 
 ## About
 
-**PolaroidMaker iOS** is a sophisticated iOS application developed by **FutureLabs.io SRL** that transforms digital photos into authentic polaroid-style images with custom typography and professional-grade output. This repository hosts the official GitHub Pages website showcasing the app's features, technical specifications, and development resources.
+**MomentFrame** is a sophisticated iOS application developed by **FutureLabs.io SRL** that transforms digital photos into authentic retro-style images with custom typography and professional-grade output. This repository hosts the official GitHub Pages website showcasing the app's features, technical specifications, and development resources.
 
 ### Key Features
 
-- 📱 **Native iOS Experience**: Built with SwiftUI for iPhone and iPad
-- 📐 **Authentic Dimensions**: Mathematically accurate polaroid proportions (10.7cm × 8.8cm)
+- 📱 **Native iOS Experience**: Built with SwiftUI for iPhone
+- 📐 **Authentic Dimensions**: Mathematically accurate retro-style proportions (10.7cm × 8.8cm)
 - ✍️ **Professional Typography**: Dual-line text system with curated fonts
 - 🌍 **Smart Location Integration**: Automatic city/country detection from GPS data
 - ⚡ **Performance Optimized**: Memory-efficient processing for large photo libraries
@@ -49,7 +49,7 @@ python3 -m http.server 8000
 
 # Deploy to GitHub Pages
 git add .
-git commit -m "Update PolaroidMaker website"
+git commit -m "Update MomentFrame website"
 git push origin main
 ```
 
@@ -143,7 +143,7 @@ Type: CNAME | Name: sig1._domainkey | Target: sig1.dkim.[domain].at.icloudmailad
 
 ```
 futurelabs-io.github.io/
-├── index.html              # Main page with PolaroidMaker content
+├── index.html              # Main page with MomentFrame content
 ├── css/
 │   └── styles.css         # iOS-inspired design system
 ├── assets/
@@ -197,12 +197,12 @@ git push origin feature/your-improvement
 
 ### FutureLabs.io SRL Branding
 
-**PolaroidMaker iOS** is developed by **FutureLabs.io SRL**, a technology company specializing in data science, artificial intelligence, and exceptional product design.
+**MomentFrame** is developed by **FutureLabs.io SRL**, a technology company specializing in data science, artificial intelligence, and exceptional product design.
 
 #### Brand Elements
 - **Company**: FutureLabs.io SRL
-- **Product**: PolaroidMaker iOS  
-- **Tagline**: "Transform your memories into timeless polaroids"
+- **Product**: MomentFrame
+- **Tagline**: "Transform your memories into timeless retro-style frames"
 - **Company Mission**: "Data, AI, and product craftsmanship"
 
 #### Color Palette
@@ -238,7 +238,7 @@ git push origin feature/your-improvement
 
 ## License
 
-This project is developed by **FutureLabs.io SRL**. The website code is open source under the MIT License. The PolaroidMaker iOS application and associated intellectual property remain proprietary to FutureLabs.io SRL.
+This project is developed by **FutureLabs.io SRL**. The website code is open source under the MIT License. The MomentFrame application and associated intellectual property remain proprietary to FutureLabs.io SRL.
 
 ---
 

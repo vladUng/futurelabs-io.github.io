@@ -1,4 +1,4 @@
-name: Deploy PolaroidMaker GitHub Page
+name: Deploy MomentFrame GitHub Page
 
 on:
   # Triggers the workflow on push or pull request events but only for the main branch
@@ -145,7 +145,7 @@ jobs:
         
       - name: Report deployment
         run: |
-          echo "🚀 PolaroidMaker GitHub Page deployed successfully!"
+          echo "🚀 MomentFrame GitHub Page deployed successfully!"
           echo "📱 Visit: ${{ steps.deployment.outputs.page_url }}"
           echo "🔧 Built from commit: ${{ github.sha }}"
           echo "📅 Deployed at: $(date)"

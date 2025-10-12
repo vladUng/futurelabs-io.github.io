@@ -277,14 +277,14 @@ body {
     justify-content: center;
 }
 
-.polaroid-preview {
+.retro-preview {
     background: white;
     padding: var(--space-sm);
     border-radius: var(--radius-sm);
     box-shadow: var(--shadow-sm);
 }
 
-.polaroid-frame {
+.retro-frame {
     background: white;
     padding: var(--space-sm);
     border-radius: var(--radius-sm);
@@ -292,7 +292,7 @@ body {
     width: 80px;
 }
 
-.polaroid-photo {
+.retro-photo {
     background: var(--surface);
     aspect-ratio: 1;
     border-radius: 2px;
@@ -303,7 +303,7 @@ body {
     margin-bottom: var(--space-xs);
 }
 
-.polaroid-text {
+.retro-text {
     font-size: 0.6rem;
     text-align: center;
     color: var(--text-secondary);
