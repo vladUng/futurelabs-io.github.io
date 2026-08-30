@@ -7,6 +7,18 @@
         <priority>1.0</priority>
     </url>
     <url>
+        <loc>https://futurelabs-io.com/privacy.html</loc>
+        <lastmod>2026-08-29</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://futurelabs-io.com/terms.html</loc>
+        <lastmod>2026-08-29</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
         <loc>https://futurelabs-io.com/404.html</loc>
         <lastmod>2025-09-21</lastmod>
         <changefreq>yearly</changefreq>
