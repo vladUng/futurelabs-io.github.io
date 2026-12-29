@@ -1,27 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://futurelabs-io.com/</loc>
-        <lastmod>2025-09-21</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
+        <loc>https://futurelabs-io.com/cuppa-mundi/</loc>
+        <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
+        <loc>https://futurelabs-io.com/momentframe/</loc>
+        <lastmod>2026-12-29</lastmod>
+    </url>
+    <url>
+        <loc>https://futurelabs-io.com/cuppa-mundi/privacy.html</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://futurelabs-io.com/privacy.html</loc>
-        <lastmod>2026-08-29</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
+        <lastmod>2026-12-29</lastmod>
     </url>
     <url>
         <loc>https://futurelabs-io.com/terms.html</loc>
-        <lastmod>2026-08-29</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
-    </url>
-    <url>
-        <loc>https://futurelabs-io.com/404.html</loc>
-        <lastmod>2025-09-21</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.1</priority>
+        <lastmod>2026-12-29</lastmod>
     </url>
 </urlset>

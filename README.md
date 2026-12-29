@@ -1,17 +1,22 @@
-# MomentFrame - GitHub Pages
+# FutureLabs.io website
 
-## About
+The website of **FutureLabs.io SRL**, at [futurelabs-io.com](https://futurelabs-io.com). Each app has a folder of its own and a tab at the top of every page.
 
-**MomentFrame** is a sophisticated iOS application developed by **FutureLabs.io SRL** that transforms digital photos into authentic retro-style images with custom typography and professional-grade output. This repository hosts the official GitHub Pages website showcasing the app's features, technical specifications, and development resources.
+| App | Folder | Colours | App Store |
+|---|---|---|---|
+| Cuppa Mundi (opens first) | `cuppa-mundi/` | green | coming soon |
+| MomentFrame | `momentframe/` | blue | [live](https://apps.apple.com/app/momentframe/id6753585464) |
 
-### Key Features
+`index.html` only forwards to `cuppa-mundi/`.
 
-- 📱 **Native iOS Experience**: Built with SwiftUI for iPhone
-- 📐 **Authentic Dimensions**: Mathematically accurate retro-style proportions (10.7cm × 8.8cm)
-- ✍️ **Professional Typography**: Dual-line text system with curated fonts
-- 🌍 **Smart Location Integration**: Automatic city/country detection from GPS data
-- ⚡ **Performance Optimized**: Memory-efficient processing for large photo libraries
-- 📤 **High-Quality Export**: 3x text scaling with iOS Share Sheet integration
+**Addresses that must keep working**, because the apps and their App Store listings link to them: `/privacy.html` and `/terms.html` (MomentFrame), `/cuppa-mundi/privacy.html`.
+
+### Adding an app
+
+1. Copy an app folder and change its texts and images.
+2. Add its colours to `css/site.css`, under the class that its pages set on the body.
+3. Add its tab and its footer links to every page. There is no build step, so the tabs are repeated in each file.
+4. Add its pages to `sitemap.xml`.
 
 ## Website Development
 
@@ -143,19 +148,18 @@ Type: CNAME | Name: sig1._domainkey | Target: sig1.dkim.[domain].at.icloudmailad
 
 ```
 futurelabs-io.github.io/
-├── index.html              # Main page with MomentFrame content
-├── css/
-│   └── styles.css         # iOS-inspired design system
-├── assets/
-│   ├── favicon.ico        # Site icon
-│   └── og-image.png       # Social media preview image
-├── .github/
-│   └── workflows/
-│       └── deploy.yml     # GitHub Actions deployment
-├── robots.txt             # Search engine directives
-├── sitemap.xml           # Auto-generated site map
-├── CNAME                 # Custom domain configuration
-└── README.md             # This file
+├── index.html              # Forwards to cuppa-mundi/
+├── cuppa-mundi/            # Page, privacy policy and images
+├── momentframe/            # Page and images
+├── privacy.html            # MomentFrame privacy policy
+├── terms.html              # MomentFrame terms of use
+├── 404.html
+├── css/site.css            # Shared by every page
+├── fonts/                  # Schibsted Grotesk
+├── .github/workflows/deploy.yml
+├── robots.txt
+├── sitemap.xml
+└── CNAME
 ```
 
 ## Contributing
@@ -192,32 +196,6 @@ git push origin feature/your-improvement
 - **CSS**: Modern CSS3 with custom properties
 - **Performance**: Images optimized, CSS minified for production
 - **Accessibility**: ARIA labels, keyboard navigation, screen reader support
-
-## Brand Guidelines
-
-### FutureLabs.io SRL Branding
-
-**MomentFrame** is developed by **FutureLabs.io SRL**, a technology company specializing in data science, artificial intelligence, and exceptional product design.
-
-#### Brand Elements
-- **Company**: FutureLabs.io SRL
-- **Product**: MomentFrame
-- **Tagline**: "Transform your memories into timeless retro-style frames"
-- **Company Mission**: "Data, AI, and product craftsmanship"
-
-#### Color Palette
-```css
---ios-blue: #007AFF     /* Primary brand color */
---ios-orange: #FF9500   /* Secondary accent */
---ios-gray: #8E8E93     /* Neutral text */
---surface: #F5F5F7      /* iOS-style backgrounds */
-```
-
-#### Typography
-- **Primary**: SF Pro Display (system font)
-- **Code**: SF Mono (monospace)
-- **Headings**: 700 weight, -0.02em letter spacing
-- **Body**: 400 weight, 1.6 line height
 
 ## Support & Contact
 

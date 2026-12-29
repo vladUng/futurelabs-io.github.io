@@ -79,13 +79,6 @@ jobs:
             done
           fi
           
-          # Check if favicon exists
-          if [ -f "assets/favicon.ico" ]; then
-            echo "✓ Favicon found"
-          else
-            echo "⚠ Favicon not found (will use default)"
-          fi
-          
       - name: Optimize Images (if any)
         run: |
           echo "Checking for images to optimize..."
@@ -105,25 +98,6 @@ jobs:
           else
             echo "No assets directory found"
           fi
-          
-      - name: Generate sitemap
-        run: |
-          echo "Generating sitemap.xml..."
-          cat > sitemap.xml << 'EOF'
-          <?xml version="1.0" encoding="UTF-8"?>
-          <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-            <url>
-              <loc>https://futurelabs-io.com/</loc>
-              <lastmod>$(date +%Y-%m-%d)</lastmod>
-              <changefreq>weekly</changefreq>
-              <priority>1.0</priority>
-            </url>
-          </urlset>
-          EOF
-          
-          # Replace the date placeholder
-          sed -i "s/\$(date +%Y-%m-%d)/$(date +%Y-%m-%d)/g" sitemap.xml
-          echo "✓ Sitemap generated"
           
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

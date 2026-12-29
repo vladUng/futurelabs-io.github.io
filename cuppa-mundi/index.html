@@ -10,69 +10,90 @@
   <meta property="og:title" content="Cuppa Mundi: Coffee Journal">
   <meta property="og:description" content="Remember what every coffee tasted like.">
   <meta property="og:image" content="https://futurelabs-io.com/cuppa-mundi/images/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://futurelabs-io.com/cuppa-mundi/">
-  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="images/icon-180.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/cuppa-mundi/images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/cuppa-mundi/images/icon-180.png">
+  <link rel="stylesheet" href="/css/site.css">
 </head>
-<body>
+<body class="cuppa-mundi">
+  <nav class="tabs" aria-label="Apps">
+    <a href="/cuppa-mundi/" aria-current="page"><img src="/cuppa-mundi/images/icon.svg" width="38" height="38" alt=""> Cuppa Mundi</a>
+    <a href="/momentframe/"><img src="/momentframe/images/icon-180.png" width="38" height="38" alt=""> MomentFrame</a>
+  </nav>
+
   <header class="opening">
     <div class="wrap">
-      <div class="words">
-        <span class="brand"><img src="images/icon.svg" alt=""> Cuppa Mundi</span>
-        <h1>Remember what every coffee tasted like</h1>
-        <p>A journal for every bag you open: where it comes from, the recipe that worked and what you tasted. Fill in what you know and leave the rest.</p>
-        <!-- Once the app is out: <p class="store"><a href="APP_STORE_LINK">Download on the App Store</a></p> -->
-        <p class="store">Coming soon to the App Store, for iPhone</p>
-      </div>
-      <div class="peek">
-        <img class="phone" src="images/coffee.webp" width="720" height="1564" alt="The page of a coffee, with its origin, its taste on a hexagon and the flavours found in it">
-      </div>
+      <h1>Remember what every coffee tasted like</h1>
+      <p class="about">A journal for every bag you open: where it comes from, the recipe that worked and what you tasted. Fill in what you know and leave the rest.</p>
+      <!-- Once the app is out: <p class="store"><a href="APP_STORE_LINK">Download on the App Store</a></p> -->
+      <p class="store">Coming soon to the App Store, for iPhone</p>
+
+      <ul class="screens">
+        <li><img src="images/coffee.webp" width="720" height="1564" alt="The page of a coffee, with its origin, its taste on a hexagon and the flavours found in it"> A page for every bag</li>
+        <li><img src="images/flavours.webp" width="720" height="1564" alt="The flavour wheel, with three flavours picked"> A wheel to name flavours</li>
+        <li><img src="images/map.webp" width="720" height="1564" alt="A globe with the number of coffees on each country"> A globe of your coffees</li>
+        <li><img src="images/connections.webp" width="720" height="1564" alt="A network that connects coffees through their flavours"> What your favourites share</li>
+      </ul>
     </div>
   </header>
 
   <main>
-    <div class="wrap views">
+    <div class="wrap features">
       <section>
-        <div>
-          <h2>Name what you taste</h2>
-          <p>Pick flavours from a wheel of twelve families, and see which ones on the bag you found yourself.</p>
-        </div>
-        <img class="phone" src="images/flavours.webp" width="720" height="1564" loading="lazy" alt="The flavour wheel, with three flavours picked">
+        <h2>Name what you taste</h2>
+        <p>Pick from a wheel of twelve flavour families, and see which ones on the bag you found yourself.</p>
       </section>
       <section>
-        <div>
-          <h2>See where it comes from</h2>
-          <p>Turn a globe with every country your coffees come from, and open one to see them.</p>
-        </div>
-        <img class="phone" src="images/map.webp" width="720" height="1564" loading="lazy" alt="A globe with the number of coffees on each country">
+        <h2>Score the cup</h2>
+        <p>Aroma, acidity, sweetness, body, bitterness and aftertaste on one hexagon.</p>
       </section>
       <section>
-        <div>
-          <h2>Learn what you like</h2>
-          <p>Follow the flavours, varieties and roasters that your favourite coffees share.</p>
-        </div>
-        <img class="phone" src="images/connections.webp" width="720" height="1564" loading="lazy" alt="A network that connects coffees through their flavours">
+        <h2>Keep the recipe that worked</h2>
+        <p>Coffee in, coffee out, grind, time and pre-infusion, for espresso, filter or your own method.</p>
+      </section>
+      <section>
+        <h2>See where it comes from</h2>
+        <p>Turn a globe with every country your coffees come from, and open one to see them.</p>
+      </section>
+      <section>
+        <h2>Learn what you like</h2>
+        <p>Follow the flavours, varieties and roasters that your favourite coffees share.</p>
+      </section>
+      <section>
+        <h2>Bring your old list</h2>
+        <p>Import a list you kept somewhere else, and take a backup out whenever you like.</p>
       </section>
     </div>
 
-    <div class="wrap terms">
-      <section>
-        <h2>Free for your first 10 coffees</h2>
-        <p>One payment opens any number of coffees, the map and the connections. There is no subscription.</p>
-      </section>
-      <section>
-        <h2>Your coffees stay on your iPhone</h2>
-        <p>No account, no ads and no tracking. The app works without a connection, and you can take a backup out whenever you like. <a href="privacy.html">Privacy policy</a></p>
-      </section>
+    <div class="terms">
+      <div class="wrap">
+        <section>
+          <h2>Free for your first 10 coffees</h2>
+          <p>One payment opens any number of coffees, the map and the connections. There is no subscription.</p>
+        </section>
+        <section>
+          <h2>Your coffees stay on your iPhone</h2>
+          <p>No account, no ads and no tracking. The app works without a connection. <a href="privacy.html">Privacy policy</a></p>
+        </section>
+      </div>
     </div>
   </main>
 
   <footer>
     <div class="wrap">
-      <span>Support: <a href="mailto:vlad@futurelabs-io.com?subject=Cuppa%20Mundi">vlad@futurelabs-io.com</a></span>
-      <a href="privacy.html">Privacy policy</a>
-      <span class="maker">Made by <a href="https://futurelabs-io.com/">FutureLabs.io SRL</a></span>
+      <div>
+        <strong>FutureLabs.io SRL</strong>
+        <p>Support: <a href="mailto:vlad@futurelabs-io.com">vlad@futurelabs-io.com</a></p>
+      </div>
+      <div>
+        <strong>Cuppa Mundi</strong>
+        <p><a href="/cuppa-mundi/privacy.html">Privacy policy</a></p>
+      </div>
+      <div>
+        <strong>MomentFrame</strong>
+        <p><a href="/privacy.html">Privacy policy</a><br><a href="/terms.html">Terms of use</a></p>
+      </div>
     </div>
   </footer>
 </body>

@@ -1,0 +1,342 @@
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/SchibstedGrotesk-400.ttf");
+}
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/SchibstedGrotesk-700.ttf");
+}
+
+/* Each app's page sets its own colours through a class on the body. */
+.cuppa-mundi {
+  --screen: #f7fbf6;
+  --ink: #1d4536;
+  --soft: #3f6152;
+  --accent: #23784f;
+  --tint: #cfe8d8;
+}
+
+.momentframe {
+  --screen: #f7fafd;
+  --ink: #17324d;
+  --soft: #40607d;
+  --accent: #1a62a8;
+  --tint: #cfe0f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--screen);
+  color: var(--ink);
+  font: 400 1.125rem/1.55 "Schibsted Grotesk", system-ui, sans-serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+h1,
+h2 {
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.wrap {
+  margin: 0 auto;
+  max-width: 1128px;
+  padding: 0 24px;
+}
+
+/* Tabs: the open one takes the page's colour and runs into it. */
+
+.tabs {
+  background: #fff;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 14px 24px 0;
+}
+
+.tabs a {
+  align-items: center;
+  border-radius: 18px 18px 0 0;
+  color: #56605b;
+  display: flex;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  gap: 12px;
+  justify-content: center;
+  padding: 14px 20px 16px;
+  text-decoration: none;
+  width: 260px;
+}
+
+.tabs a:hover {
+  background: #f0f3f1;
+}
+
+.tabs a[aria-current] {
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.tabs a:focus-visible {
+  outline-offset: -5px;
+}
+
+.tabs img {
+  border-radius: 22.5%;
+  height: 38px;
+  width: 38px;
+}
+
+/* Opening */
+
+.opening {
+  background: var(--tint);
+  text-align: center;
+}
+
+.opening .wrap {
+  padding-bottom: 72px;
+  padding-top: 64px;
+}
+
+.opening h1 {
+  font-size: clamp(2.375rem, 5.6vw, 4.125rem);
+  margin: 0 auto 20px;
+  max-width: 13em;
+}
+
+.opening .about {
+  margin: 0 auto 26px;
+  max-width: 34em;
+}
+
+.store {
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.store a {
+  background: var(--accent);
+  border-radius: 12px;
+  color: #fff;
+  display: inline-block;
+  padding: 13px 22px;
+  text-decoration: none;
+}
+
+.store a:hover {
+  background: var(--ink);
+}
+
+.screens {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  margin-top: 52px;
+  padding: 0;
+}
+
+.screens li {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.screens img {
+  border: 7px solid var(--ink);
+  border-radius: 38px;
+  display: block;
+  height: auto;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+/* What it does */
+
+.features {
+  display: grid;
+  gap: 40px 56px;
+  grid-template-columns: repeat(3, 1fr);
+  padding-bottom: 80px;
+  padding-top: 80px;
+}
+
+.features h2 {
+  font-size: 1.375rem;
+  margin-bottom: 8px;
+}
+
+.features p {
+  color: var(--soft);
+}
+
+/* Price and privacy */
+
+.terms {
+  border-top: 2px solid var(--tint);
+}
+
+.terms .wrap {
+  display: grid;
+  gap: 56px;
+  grid-template-columns: 1fr 1fr;
+  padding-bottom: 80px;
+  padding-top: 64px;
+}
+
+.terms h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.terms p {
+  max-width: 28em;
+}
+
+footer {
+  background: #1b1f1d;
+  color: #eef2ef;
+  font-size: 1rem;
+}
+
+footer .wrap {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  padding-bottom: 40px;
+  padding-top: 40px;
+}
+
+footer p {
+  margin-top: 6px;
+}
+
+footer a {
+  color: inherit;
+}
+
+footer a:focus-visible {
+  outline-color: #fff;
+}
+
+/* Privacy policies and terms of use */
+
+.policy {
+  max-width: 760px;
+  padding-bottom: 72px;
+  padding-top: 56px;
+}
+
+.policy h1 {
+  font-size: 2.75rem;
+  margin-bottom: 8px;
+}
+
+.policy h2 {
+  font-size: 1.375rem;
+  margin: 40px 0 8px;
+}
+
+.policy li {
+  margin-bottom: 8px;
+}
+
+.policy .date {
+  color: var(--soft);
+}
+
+.policy .short {
+  background: var(--tint);
+  border-radius: 16px;
+  margin-top: 32px;
+  padding: 20px 24px;
+}
+
+@media (max-width: 800px) {
+  .tabs {
+    gap: 4px;
+    padding: 10px 10px 0;
+  }
+
+  .tabs a {
+    border-radius: 15px 15px 0 0;
+    flex: 1;
+    font-size: 1rem;
+    gap: 9px;
+    padding: 11px 6px 13px;
+  }
+
+  .tabs img {
+    height: 32px;
+    width: 32px;
+  }
+
+  .opening .wrap {
+    padding-bottom: 48px;
+    padding-top: 40px;
+  }
+
+  /* The screens scroll sideways, out to both edges of the phone. */
+  .screens {
+    gap: 16px;
+    grid-template-columns: repeat(4, 230px);
+    margin: 36px -24px 0;
+    overflow-x: auto;
+    padding: 0 24px;
+    scroll-padding: 24px;
+    scroll-snap-type: x proximity;
+  }
+
+  .screens li {
+    scroll-snap-align: start;
+  }
+
+  .screens img {
+    border-radius: 34px;
+    border-width: 6px;
+  }
+
+  .features,
+  .terms .wrap,
+  footer .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    gap: 28px;
+    padding-bottom: 56px;
+    padding-top: 56px;
+  }
+
+  .terms .wrap {
+    gap: 36px;
+    padding-bottom: 56px;
+    padding-top: 48px;
+  }
+
+  .policy {
+    padding-top: 40px;
+  }
+
+  .policy h1 {
+    font-size: 2.25rem;
+  }
+}
