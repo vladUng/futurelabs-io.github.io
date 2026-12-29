@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#23784F"/>
+  <g transform="translate(444 459) scale(0.9)">
+    <!-- the stand -->
+    <path d="M0,380 V464" fill="none" stroke="#F7FBF6" stroke-width="52"/>
+    <path d="M-146,464 H146" fill="none" stroke="#F7FBF6" stroke-width="58" stroke-linecap="round"/>
+    <!-- the globe leans like the Earth does -->
+    <g transform="rotate(23.5)">
+      <path d="M0,-380 A380,380 0 0 1 0,380" fill="none" stroke="#F7FBF6" stroke-width="52" stroke-linecap="round"/>
+      <clipPath id="bean"><ellipse rx="244" ry="308"/></clipPath>
+      <mask id="crease" maskUnits="userSpaceOnUse" x="-600" y="-600" width="1200" height="1200">
+        <rect x="-600" y="-600" width="1200" height="1200" fill="#fff"/>
+        <path d="M-127,-404 L0,-308 C220,-142 -220,142 0,308 L127,404" fill="none" stroke="#000" stroke-width="46"/>
+      </mask>
+      <g mask="url(#crease)"><g clip-path="url(#bean)">
+        <rect x="-244" y="-308" width="488" height="616" fill="#F0905F"/>
+        <path d="M-127,-404 L0,-308 C220,-142 -220,142 0,308 L127,404 L-600,404 L-600,-404 Z" fill="#F7FBF6"/>
+      </g></g>
+    </g>
+  </g>
+</svg>
