@@ -4,12 +4,12 @@ The website of **FutureLabs.io SRL**, at [futurelabs-io.com](https://futurelabs-
 
 | App | Folder | Colours | App Store |
 |---|---|---|---|
-| Cuppa Mundi (opens first) | `cuppa-mundi/` | green | coming soon |
+| Coffee Threads (opens first) | `coffee-threads/` | green | coming soon |
 | MomentFrame | `momentframe/` | blue | [live](https://apps.apple.com/app/momentframe/id6753585464) |
 
-`index.html` only forwards to `cuppa-mundi/`.
+`index.html` only forwards to `coffee-threads/`.
 
-**Addresses that must keep working**, because the apps and their App Store listings link to them: `/privacy.html` and `/terms.html` (MomentFrame), `/cuppa-mundi/privacy.html`.
+**Addresses that must keep working**, because the apps and their App Store listings link to them: `/privacy.html` and `/terms.html` (MomentFrame), `/coffee-threads/privacy.html`.
 
 ### Adding an app
 
@@ -148,8 +148,8 @@ Type: CNAME | Name: sig1._domainkey | Target: sig1.dkim.[domain].at.icloudmailad
 
 ```
 futurelabs-io.github.io/
-├── index.html              # Forwards to cuppa-mundi/
-├── cuppa-mundi/            # Page, privacy policy and images
+├── index.html              # Forwards to coffee-threads/
+├── coffee-threads/            # Page, privacy policy and images
 ├── momentframe/            # Page and images
 ├── privacy.html            # MomentFrame privacy policy
 ├── terms.html              # MomentFrame terms of use
